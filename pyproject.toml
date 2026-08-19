@@ -1,0 +1,22 @@
+[project]
+name = "vapi-voice-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aehsan Ali", email = "aahesan41@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.141.1",
+    "sqlalchemy>=2.0.52",
+    "streamlit>=1.61.1",
+    "uvicorn>=0.52.3",
+]
+
+[project.scripts]
+vapi-voice-agent = "vapi_voice_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
